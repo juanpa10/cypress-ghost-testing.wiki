@@ -6,7 +6,7 @@ En esta sección se detallan los escenarios de prueba diseñados para validar la
 ## ES1: Login
 
 ***
-### ## Objetivo
+### Objetivo
 ob
 
 ### Pasos de Prueba
