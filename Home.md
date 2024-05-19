@@ -12,3 +12,5 @@
 10. Crear miembro.
 11. Editar miembro.
 12. Logout seguro.
+13. Editar datos Mailgun.
+14. Editar información de lenguaje.
